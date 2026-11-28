@@ -1,0 +1,6 @@
+{
+  "name": "Hotel Montaña Verde — Asistente de Reservas",
+  "description": "Sistema web inteligente de atención, consulta de disponibilidad sin superposición y reservas de alojamiento y alimentación para Hotel Montaña Verde.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
